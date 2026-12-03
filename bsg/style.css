@@ -1,0 +1,73 @@
+/* Battlestar Galactica mod — Colonial CIC. Amber phosphor on black, canted-corner panels, a CRT scanline overlay.
+   Scoped to [data-mod="bsg"]. Declarative only (no code, no external fonts) — condensed system stacks + uppercase. */
+
+[data-mod="bsg"] { --b-am:#ffb000; --b-amd:#9a7f2c; --b-pz:#ffd36b; --b-grn:#5fcf6a; --b-rd:#ff4328; --b-blk:#050604;
+  --b-cond:"Arial Narrow","Roboto Condensed","Oswald","Helvetica Neue Condensed",system-ui,sans-serif;
+  --b-oct:polygon(10px 0,calc(100% - 10px) 0,100% 10px,100% calc(100% - 10px),calc(100% - 10px) 100%,10px 100%,0 calc(100% - 10px),0 10px); }
+
+[data-mod="bsg"] body, [data-mod="bsg"] .shell { background:#050604; }
+[data-mod="bsg"] h1, [data-mod="bsg"] h2, [data-mod="bsg"] .card h2, [data-mod="bsg"] .bsg-badge { font-family:var(--b-cond); }
+
+/* sidebar */
+[data-mod="bsg"] .nav { background:#050604; gap:2px; padding:8px 0; }
+[data-mod="bsg"] .nav-brand { background:#050604; border:none; border-bottom:1px solid #4a3a12; border-radius:0; }
+[data-mod="bsg"] .nav-brand .brand img { filter:brightness(0) saturate(100%) invert(72%) sepia(60%) saturate(1200%) hue-rotate(2deg) brightness(102%) contrast(101%); }
+[data-mod="bsg"] .nav-user .nav-name { color:var(--b-pz); } [data-mod="bsg"] .nav-user .nav-role { color:var(--b-amd); }
+[data-mod="bsg"] .nav-items button, [data-mod="bsg"] .nav-items a.nav-item, [data-mod="bsg"] .nav-group > [data-toggle] {
+  background:transparent; color:var(--b-amd); text-transform:uppercase; font-weight:700; letter-spacing:.1em; border-radius:0; border-left:3px solid transparent; }
+[data-mod="bsg"] .nav-items button svg, [data-mod="bsg"] .nav-group > [data-toggle] svg { color:var(--b-amd); }
+[data-mod="bsg"] .nav-items button:hover, [data-mod="bsg"] .nav-group > [data-toggle]:hover { background:rgba(255,176,0,.08); color:var(--b-pz); }
+[data-mod="bsg"] .nav-items button.active { color:var(--b-pz); border-left-color:var(--b-pz); background:rgba(255,176,0,.1); }
+[data-mod="bsg"] .nav-items button.active svg { color:var(--b-pz); }
+[data-mod="bsg"] .nav-count { background:var(--b-rd); color:#050604; border-radius:0; }
+[data-mod="bsg"] .nav-version { color:var(--b-amd); letter-spacing:.12em; text-transform:uppercase; }
+
+/* top bar */
+[data-mod="bsg"] .top-sticky { background:#050604; }
+[data-mod="bsg"] .topbar { background:#0e0d07; color:var(--b-am); border:1px solid #4a3a12; border-radius:0; clip-path:var(--b-oct); min-height:50px; }
+[data-mod="bsg"] .topbar .icon-btn { color:var(--b-am); }
+[data-mod="bsg"] .topbar .ver-chip { background:var(--b-am); color:#050604; border-radius:0; }
+[data-mod="bsg"] .topbar select, [data-mod="bsg"] .acct-av { border-radius:0; }
+[data-mod="bsg"] .main { padding:0 14px 40px; }
+
+/* content */
+[data-mod="bsg"] h1 { color:var(--b-pz); text-transform:uppercase; font-weight:800; letter-spacing:.12em; }
+[data-mod="bsg"] .dash-tabs a { background:#0e0d07; color:var(--b-amd); border:1px solid #4a3a12; border-radius:0; text-transform:uppercase; font-weight:700; letter-spacing:.06em; }
+[data-mod="bsg"] .dash-tabs a.on { background:var(--b-am); color:#050604; border-color:var(--b-am); }
+[data-mod="bsg"] .card { background:#0e0d07; color:var(--b-am); border:1px solid #4a3a12; border-radius:0; clip-path:var(--b-oct); }
+[data-mod="bsg"] .card h2 { color:var(--b-pz); text-transform:uppercase; font-weight:800; letter-spacing:.08em; border-bottom:1px solid #4a3a12; padding-bottom:6px; }
+[data-mod="bsg"] .card .muted, [data-mod="bsg"] .card .small { color:var(--b-amd); }
+[data-mod="bsg"] .tile { background:#0e0d07; color:var(--b-am); border:1px solid #4a3a12; border-radius:0; clip-path:var(--b-oct); }
+[data-mod="bsg"] .tile .tile-n, [data-mod="bsg"] .tile b, [data-mod="bsg"] .tile strong { font-family:var(--b-cond); font-weight:800; color:var(--b-pz); }
+[data-mod="bsg"] .dash-bars .bar { background:#2a2109; border-radius:0; }
+[data-mod="bsg"] .dash-bars .bar i { background:var(--b-am); border-radius:0; }
+[data-mod="bsg"] .btn, [data-mod="bsg"] .pill, [data-mod="bsg"] .chip { border-radius:0 !important; text-transform:uppercase; font-weight:700; letter-spacing:.05em; }
+[data-mod="bsg"] .btn.primary { background:var(--b-am); color:#050604; border-color:var(--b-am); }
+[data-mod="bsg"] a { color:var(--b-grn); }
+[data-mod="bsg"] .card a { color:var(--b-pz); }
+[data-mod="bsg"] .dot.on { background:var(--b-grn); } [data-mod="bsg"] .dot.off { background:var(--b-rd); }
+[data-mod="bsg"] .status.ok { color:var(--b-grn); } [data-mod="bsg"] .status.err, [data-mod="bsg"] .status.bad { color:var(--b-rd); }
+[data-mod="bsg"] .status.warn { color:var(--b-am); }
+[data-mod="bsg"] table thead th { color:var(--b-pz); text-transform:uppercase; letter-spacing:.06em; border-bottom:1px solid #4a3a12; }
+[data-mod="bsg"] table td { border-bottom:1px solid #241d0c; }
+
+/* CIC frame (layout.html) */
+[data-mod="bsg"] #tm-mod-layout { background:#050604; }
+[data-mod="bsg"] .bsg-frame { display:grid; grid-template-columns:196px 1fr; gap:8px; padding:8px; min-height:100vh; background:#050604; }
+[data-mod="bsg"] .bsg-rail { display:flex; flex-direction:column; gap:4px; background:#0e0d07; border:1px solid #4a3a12; clip-path:var(--b-oct); }
+[data-mod="bsg"] .bsg-badge { color:var(--b-am); font-weight:800; font-size:1.2rem; letter-spacing:.14em; text-align:center; padding:12px 6px 8px; border-bottom:1px solid #4a3a12; }
+[data-mod="bsg"] .bsg-nav { flex:1; min-height:0; overflow:auto; }
+[data-mod="bsg"] .bsg-nav .nav { position:static; height:auto; width:auto; background:transparent; overflow:visible; border:none; padding:6px 0; }
+[data-mod="bsg"] .bsg-nav .nav-brand { display:none; }
+[data-mod="bsg"] .bsg-stripe { height:14px; background:repeating-linear-gradient(90deg,var(--b-am) 0 16px,#050604 16px 22px); opacity:.5; }
+[data-mod="bsg"] .bsg-maincol { display:flex; flex-direction:column; gap:8px; min-width:0; }
+[data-mod="bsg"] .bsg-top { display:flex; }
+[data-mod="bsg"] .bsg-top .top-sticky { position:static; width:100%; }
+[data-mod="bsg"] .bsg-top .topbar { margin:0; height:100%; }
+[data-mod="bsg"] .bsg-body { flex:1; min-width:0; }
+[data-mod="bsg"] .bsg-body .main { padding:0 6px 30px; }
+/* CRT overlay: scanlines + vignette + amber phosphor glow, over everything, click-through */
+[data-mod="bsg"] .bsg-crt { position:fixed; inset:0; pointer-events:none; z-index:60;
+  background:repeating-linear-gradient(0deg,rgba(0,0,0,.14) 0 1px,transparent 1px 3px),
+    radial-gradient(135% 125% at 50% 46%,transparent 58%,rgba(0,0,0,.5) 100%),
+    radial-gradient(120% 100% at 50% 46%,rgba(255,176,0,.05),transparent 70%); }

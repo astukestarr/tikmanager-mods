@@ -1,0 +1,37 @@
+{
+  "name": "Stark Industries",
+  "author": "TikManager",
+  "version": "1.0.0",
+  "description": "A J.A.R.V.I.S. holographic HUD — cyan and gold hairlines on deep navy, corner brackets on every panel, an arc-reactor glow and a faint scanline. Projected light.",
+  "mode": "dark",
+  "css": true,
+  "layout": true,
+  "swatch": [
+    "#35c8ff",
+    "#040c16",
+    "#ffcf5a"
+  ],
+  "tokens": {
+    "--bg": "#040c16",
+    "--panel": "#0a1a28",
+    "--panel-2": "#0e2233",
+    "--text": "#bfe6ff",
+    "--muted": "#6fa6c4",
+    "--border": "#1d4a66",
+    "--accent": "#35c8ff",
+    "--accent-soft": "#07202e",
+    "--on-accent": "#04121f",
+    "--brand-accent": "#35c8ff",
+    "--good": "#49e6a0",
+    "--bad": "#ff6a5a",
+    "--warn": "#ffcf5a",
+    "--info": "#35c8ff",
+    "--nav-bg": "#040c16",
+    "--nav-bg2": "#081726",
+    "--nav-text": "#35c8ff",
+    "--nav-muted": "#6fa6c4",
+    "--radius": "3px",
+    "--shadow": "none",
+    "--shadow-lift": "none"
+  }
+}
